@@ -1,0 +1,26 @@
+/* color scheme should be dependent on general vibe of the images in the albums */
+/* could it change with what album is selceted? yes. Should it? idk */
+
+header {
+    display: flex;
+    align-items: center;
+    color: green;
+    justify-content: space-between;
+}
+
+header .buttons {
+    /* make them button's look good */
+    display: flex;
+}
+
+header .darkmode {
+    margin-left: 1rem;
+}
+
+header .title {
+    display: flex;
+}
+
+footer {
+    text-align: center;
+}

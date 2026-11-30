@@ -11,6 +11,7 @@ header {
 header .buttons {
     /* make them button's look good */
     display: flex;
+    padding-left: 10px;
 }
 
 header .darkmode {
@@ -19,6 +20,14 @@ header .darkmode {
 
 header .title {
     display: flex;
+}
+
+header .fa-house {
+    margin-left: -3px;
+}
+
+header .darkmode {
+    padding: 0 1px;
 }
 
 footer {

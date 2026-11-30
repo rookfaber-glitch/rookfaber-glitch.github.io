@@ -1,0 +1,6 @@
+Citations:
+
+https://www.shutterstock.com/image-photo/isolated-digital-mirrorless-camera-falling-on-2388816573
+    Used for the camera present on the icon
+https://fontawesome.com
+    Used for various icons around the website

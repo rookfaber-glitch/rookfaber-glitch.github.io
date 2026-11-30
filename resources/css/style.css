@@ -24,3 +24,12 @@ header .title {
 footer {
     text-align: center;
 }
+
+#container {
+    display: flex;
+    align-items: center;
+}
+
+#container p {
+    margin-left: 1em;
+}

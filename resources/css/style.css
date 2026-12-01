@@ -40,9 +40,16 @@ footer {
 
 #container {
     display: flex;
-    align-items: center;
 }
 
 #container p {
     margin-left: 1em;
+}
+
+#container img {
+    margin: 25px;
+}
+
+.album-cover {
+    /* stupid dum dum java goes here */
 }

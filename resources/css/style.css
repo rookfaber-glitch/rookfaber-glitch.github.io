@@ -38,15 +38,19 @@ footer {
     text-align: center;
 }
 
-#container {
+.container {
     display: flex;
 }
 
-#container p {
+.right {
+    justify-content: flex-end;
+}
+
+.container p {
     margin-left: 1em;
 }
 
-#container img {
+.container img {
     margin: 25px;
 }
 

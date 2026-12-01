@@ -8,18 +8,21 @@ header {
     justify-content: space-between;
 }
 
+header .title {
+    display: flex;
+    align-items: center;
+}
+
+header .title img {
+    height: 1.5rem;
+    width: 1.5rem;
+    margin-right: 0.5rem;
+}
+
 header .buttons {
     /* make them button's look good */
     display: flex;
     padding-left: 10px;
-}
-
-header .darkmode {
-    margin-left: 1rem;
-}
-
-header .title {
-    display: flex;
 }
 
 header .fa-house {
@@ -28,6 +31,7 @@ header .fa-house {
 
 header .darkmode {
     padding: 0 1px;
+    margin-left: 1rem;
 }
 
 footer {

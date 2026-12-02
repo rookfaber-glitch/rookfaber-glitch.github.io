@@ -59,12 +59,9 @@ footer {
     box-sizing: border-box;
 }
 
-.active, .collapsible:hover {
-  background-color: #555;
-}
-
-.collapsible {
-    padding: 2px;
+.collapsible img {
+    height:220px;
+    width:223.5px; 
     box-sizing: border-box;
 }
 

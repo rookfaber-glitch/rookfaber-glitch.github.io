@@ -4,3 +4,5 @@ https://www.shutterstock.com/image-photo/isolated-digital-mirrorless-camera-fall
     Used for the camera present on the icon
 https://fontawesome.com
     Used for various icons around the website
+https://www.w3schools.com/howto/howto_js_collapsible.asp
+    Collapsible junk

@@ -50,10 +50,27 @@ footer {
     margin-left: 1em;
 }
 
-.container img {
+.container .album {
     margin: 25px;
 }
 
-.album-cover {
-    /* stupid dum dum java goes here */
+.content img {
+    padding: 2px;
+    box-sizing: border-box;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible {
+    padding: 2px;
+    box-sizing: border-box;
+}
+
+.content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-out;
+  position: absolute;
 }

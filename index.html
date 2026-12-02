@@ -27,22 +27,57 @@
         </div>
     </header>
     <hr>
-        <div class="content"> <!-- probs don't need this tag, remove it once there's actually stuff in here -->
-            <p style="font-size:30px"><strong><em>Hello</em></strong></p>
-            <div class="container">
-                <img src="resources/images/logo.jpeg" height="220px" width="220px">
-                <p class="inline-p" style="font-size:20px">Hello, my name is Rook Faber, I am an upcoming photographer with experience in both photoshop and lightroom. I mainly do landscape and action shots, but have experience with portrait and architectural photography. </p>
+        <p style="font-size:30px"><strong><em>Hello</em></strong></p>
+        <div class="container">
+            <div class="album">
+                <img src="resources/images/logo.jpeg" height="220px" width="223.5px" class="collapsible">
+                <div class="content" style="background-color: white;">
+                    <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                    <img src="resources/images/logo.jpeg" height="110px" width="110px"><br>
+                    <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                    <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                </div>
             </div>
-            <div class="container right">
-                <p>Example album of my action/portrait shots during a robotics competition</p> <img src="resources/images/bot.jpg" width=220px height=220px class="album-cover">
-            </div>
-            <div class="container">
-                <p></p>
-            </div>
-       </div>
+            
+            <p class="inline-p" style="font-size:20px">Hello, my name is Rook Faber, I am an upcoming photographer with experience in both photoshop and lightroom. I mainly do landscape and action shots, but have experience with portrait and architectural photography. </p>
+        </div>
+
+        <div class="container right">
+            <p>Example album of my action/portrait shots during a robotics competition</p> <img src="resources/images/bot.jpg" width=220px height=220px class="album-cover">
+        </div>
+        <div class="container">
+            <p></p>
+        </div>
     <hr>
     <footer>
         <p>Rook Faber - Ari Rahmani - <a href="https://google.com">Resume Link<!-- other words here --></a> - 2026-27</p>
     </footer>
+
+    <script>
+        var coll = document.getElementsByClassName("collapsible");
+        console.log(coll);
+        var i;
+
+        for (i = 0; i < coll.length; i++) {
+            coll[i].addEventListener("mouseover", function(){
+                this.classList.toggle("active");
+                var content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                }
+            });
+            coll[i].addEventListener("mouseout", function(){
+                this.classList.toggle("active");
+                var content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                }
+            });
+        }
+    </script>
   </body>
 </html>

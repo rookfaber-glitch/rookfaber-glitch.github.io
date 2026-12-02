@@ -30,8 +30,12 @@
         <p style="font-size:30px"><strong><em>Hello</em></strong></p>
         <div class="container">
             <div class="album">
-                <img src="resources/images/logo.jpeg" height="220px" width="223.5px" class="collapsible">
-                <div class="content" style="background-color: white;">
+                <div class="collapsible">
+                    <img src="resources/images/logo.jpeg">
+                    <i class="fa-solid fa-angle-down" style="left: 5px; bottom: 220px; position:relative; mix-blend-mode: difference; color:white"></i>
+                    <i class="fa-solid fa-angle-up" style="left: 5px; bottom: 220px; position:relative; display:none; mix-blend-mode: difference; color:white"></i>
+                </div>
+                <div class="content" style="background-color: white; margin-top:-15px">
                     <img src="resources/images/logo.jpeg" height="110px" width="110px">
                     <img src="resources/images/logo.jpeg" height="110px" width="110px"><br>
                     <img src="resources/images/logo.jpeg" height="110px" width="110px">
@@ -55,27 +59,22 @@
 
     <script>
         var coll = document.getElementsByClassName("collapsible");
-        console.log(coll);
         var i;
 
         for (i = 0; i < coll.length; i++) {
             coll[i].addEventListener("mouseover", function(){
                 this.classList.toggle("active");
+                this.getElementsByClassName("fa-angle-down")[0].style.display = "none";
+                this.getElementsByClassName("fa-angle-up")[0].style.display = "block";
                 var content = this.nextElementSibling;
-                if (content.style.maxHeight) {
-                    content.style.maxHeight = null;
-                } else {
-                    content.style.maxHeight = content.scrollHeight + "px";
-                }
+                content.style.maxHeight = content.scrollHeight + "px";
             });
             coll[i].addEventListener("mouseout", function(){
                 this.classList.toggle("active");
+                this.getElementsByClassName("fa-angle-up")[0].style.display = "none";
+                this.getElementsByClassName("fa-angle-down")[0].style.display = "block";
                 var content = this.nextElementSibling;
-                if (content.style.maxHeight) {
-                    content.style.maxHeight = null;
-                } else {
-                    content.style.maxHeight = content.scrollHeight + "px";
-                }
+                content.style.maxHeight = null;
             });
         }
     </script>

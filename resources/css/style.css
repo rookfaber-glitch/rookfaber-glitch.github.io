@@ -94,3 +94,10 @@ footer {
 .inline-p {
     font-size: 20px;
 }
+
+#justified-box {
+    display: flex; 
+    justify-content: space-between; 
+    margin: 30px;
+    flex-wrap: wrap;
+}

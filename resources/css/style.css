@@ -65,9 +65,32 @@ footer {
     box-sizing: border-box;
 }
 
+.fa-angle-down, .fa-angle-up {
+    left: 5px;
+    bottom: 220px;
+    position: relative;
+    mix-blend-mode: difference;
+    color:white
+}
+
+.fa-angle-up {
+    display: none;
+}
+
 .content {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.5s ease-out;
-  position: absolute;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    position: absolute;
+    background-color: white;
+    margin-top: -15px;
+}
+
+/* Home page stuff */
+.background-header {
+    background-image: url("../icons/icon_big.png"); /*put an appropriate image here */
+}
+
+.inline-p {
+    font-size: 20px;
 }

@@ -27,12 +27,84 @@
         </div>
     </header>
     <hr>
-    <div class="content"> <!-- probs don't need this tag, remove it once there's actually stuff in here -->
-        <p>hello</p>
-        <img height="220px" width="440px">
+    <div id="justified-box" width=100%;>
+        <div class="album">
+            <div class="collapsible">
+                <img src="resources/images/logo.jpeg">
+                <i class="fa-solid fa-angle-down" style="left: 5px; bottom: 220px; position:relative; mix-blend-mode: difference; color:white"></i>
+                <i class="fa-solid fa-angle-up" style="left: 5px; bottom: 220px; position:relative; display:none; mix-blend-mode: difference; color:white"></i>
+            </div>
+            <div class="content" style="background-color: white; margin-top:-15px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px"><br>
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+            </div>
+            <p></p>
+        </div>
+        <div class="album">
+            <div class="collapsible">
+                <img src="resources/images/logo.jpeg">
+                <i class="fa-solid fa-angle-down" style="left: 5px; bottom: 220px; position:relative; mix-blend-mode: difference; color:white"></i>
+                <i class="fa-solid fa-angle-up" style="left: 5px; bottom: 220px; position:relative; display:none; mix-blend-mode: difference; color:white"></i>
+            </div>
+            <div class="content" style="background-color: white; margin-top:-15px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px"><br>
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+            </div>
+        </div>
+        <div class="album">
+            <div class="collapsible">
+                <img src="resources/images/logo.jpeg">
+                <i class="fa-solid fa-angle-down" style="left: 5px; bottom: 220px; position:relative; mix-blend-mode: difference; color:white"></i>
+                <i class="fa-solid fa-angle-up" style="left: 5px; bottom: 220px; position:relative; display:none; mix-blend-mode: difference; color:white"></i>
+            </div>
+            <div class="content" style="background-color: white; margin-top:-15px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px"><br>
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+            </div>
+        </div>
+        <div class="album">
+            <div class="collapsible">
+                <img src="resources/images/logo.jpeg">
+                <i class="fa-solid fa-angle-down" style="left: 5px; bottom: 220px; position:relative; mix-blend-mode: difference; color:white"></i>
+                <i class="fa-solid fa-angle-up" style="left: 5px; bottom: 220px; position:relative; display:none; mix-blend-mode: difference; color:white"></i>
+            </div>
+            <div class="content" style="background-color: white; margin-top:-15px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px"><br>
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+                <img src="resources/images/logo.jpeg" height="110px" width="110px">
+            </div>
+        </div>
     </div>
     <hr>
     <footer>
+        <script>
+            var coll = document.getElementsByClassName("collapsible");
+            var i;
+
+            for (i = 0; i < coll.length; i++) {
+                coll[i].addEventListener("mouseover", function(){
+                    this.classList.toggle("active");
+                    this.getElementsByClassName("fa-angle-down")[0].style.display = "none";
+                    this.getElementsByClassName("fa-angle-up")[0].style.display = "block";
+                    var content = this.nextElementSibling;
+                    content.style.maxHeight = content.scrollHeight + "px";
+                });
+                coll[i].addEventListener("mouseout", function(){
+                    this.classList.toggle("active");
+                    this.getElementsByClassName("fa-angle-up")[0].style.display = "none";
+                    this.getElementsByClassName("fa-angle-down")[0].style.display = "block";
+                    var content = this.nextElementSibling;
+                    content.style.maxHeight = null;
+                });
+            }
+        </script>
         <p>Rook Faber - Ari Rahmani - <a href="https://google.com">Resume Link<!-- other words here --></a> - 2026-27</p>
     </footer>
   </body>

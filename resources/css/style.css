@@ -99,3 +99,14 @@ footer {
 .inline-p {
     font-size: 20px;
 }
+
+.album {
+    max-width: 50%;
+}
+
+#justified-box {
+    display: flex; 
+    justify-content: space-between; 
+    margin: 30px;
+    flex-wrap: wrap;
+}

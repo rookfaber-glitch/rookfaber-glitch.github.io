@@ -2,7 +2,11 @@ function darkmode() {
     alert("hi");
 }
 
-function formSubmission() {
-    var inputName = document.getElementById("name");
-    inputName.style.display = "none"; //fix
+function registration() {
+    var hideDiv = document.getElementById("registration");
+    hideDiv.style.display = "none";
+    var showDiv = document.getElementById("thanks");
+    showDiv.style.display = "block";
+    event.preventDefault();
+    this.rest;
 }

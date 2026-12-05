@@ -1,5 +1,7 @@
 function darkmode() {
-    alert("hi");
+    var ps = document.getElementsByTagName("P");
+    ps.style.color = "white";
+    document.body.style.background = "darkgray";
 }
 
 function registration() {

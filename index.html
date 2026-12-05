@@ -35,67 +35,31 @@
     </div>
     <hr>
         <p style="font-size:30px"><strong><em>Hello</em></strong></p>
-        <div class="container">
-             <div class="album">
-                 <div class="collapsible">
-                     <img src="resources/images/logo.jpeg">
-                     <i class="fa-solid fa-angle-down"></i>
-                     <i class="fa-solid fa-angle-up"></i>
-                 </div>
-                 <div class="content" style="max-width: 230px">
-                     <img src="resources/images/logo.jpeg" height="110px" width="110px">
-                     <img src="resources/images/logo.jpeg" height="110px" width="110px">
-                     <img src="resources/images/logo.jpeg" height="110px" width="110px">
-                     <img src="resources/images/logo.jpeg" height="110px" width="110px">
-                </div>
-            </div>
+        <img src="resources/images/logo.jpeg" height="110px" width="110px">
             <p class="inline-p" style="font-size:20px">Hello, my name is Rook Faber, I am an upcoming photographer with experience in both photoshop and lightroom. I mainly do landscape and action shots, but have experience with portrait and architectural photography. </p>
+
+        <div class="container right">
+            <p>Example Photo of a action/portrait shot during a robotics competition. I used lighting, motion, and various shutter speeds in this album to achieve some of my best photos. These were some of my first professional looking photos.</p> 
+            <img src="resources/images/bot.jpg" width=420px height=220px class="album-cover">
+        </div>
+    
+        <div class="container">
+            <img src="resources\images\IMG_4348.JPG" width=420px height=220px class="album-cover"> 
+            <p>This is one of my best examples of perspective shooting. I tried to make the shot seem like it was from the eyes of an ant and i think it turned out very well.</p>
         </div>
 
         <div class="container right">
-            <p>Example album of my action/portrait shots during a robotics competition. I used lighting, motion, and various shutter speeds in this album to achieve some of my best photos. These were taken with a Canon model >>>x<<< and are some of my first professional looking photos.</x></p> <img src="resources/images/bot.jpg" width=420px height=220px class="album-cover">
+            <p>I captured this from my car window and simply love how it turned out. The logo of the CREST building is perfectly in focus, with the mascot off to the left. The sharpness of the photo is an example of my skills when professional setups aren't available</p>
+            <img src="resources\images\IMG_6952.JPG" width=420px height=220px class="album-cover"> 
         </div>
-    
+
         <div class="container">
-            <img src="resources/images/bot.jpg" width=420px height=220px class="album-cover"> <p>Example album of my action/portrait shots during a robotics competition. I used lighting, motion, and various shutter speeds in this album to achieve some of my best photos. These were taken with a Canon model >>>x<<< and are some of my first professional looking photos.</x></p>
-        </div>
-    
-        <div class="container right">
-            <p>Example album of my action/portrait shots during a robotics competition. I used lighting, motion, and various shutter speeds in this album to achieve some of my best photos. These were taken with a Canon model >>>x<<< and are some of my first professional looking photos.</x></p> <img src="resources/images/bot.jpg" width=420px height=220px class="album-cover">
-        </div>
-    
-        <div class="container">
-            <img src="resources/images/bot.jpg" width=420px height=220px class="album-cover"> <p>Example album of my action/portrait shots during a robotics competition. I used lighting, motion, and various shutter speeds in this album to achieve some of my best photos. These were taken with a Canon model >>>x<<< and are some of my first professional looking photos.</x></p>
-        </div>
-    
-        <div class="container right">
-            <p>Example album of my action/portrait shots during a robotics competition. I used lighting, motion, and various shutter speeds in this album to achieve some of my best photos. These were taken with a Canon model >>>x<<< and are some of my first professional looking photos.</x></p> <img src="resources/images/bot.jpg" width=420px height=220px class="album-cover">
+            <img src="resources\images\toolcolorthing.png" width=420px height=220px class="album-cover"> 
+            <p>This is an example portrait of the lead guitarist of one of my favorite bands. I edited the photo with Adobe Photoshop to achieve a double exposure effect. I really enjoy how it turned out and it is one of my best looking photos</p>
         </div>
     <hr>
     <footer>
         <p>Rook Faber - Ari Rahmani - <a href="https://google.com">Resume Link<!-- other words here --></a> - 2026-27</p>
     </footer>
-
-    <script>
-        var coll = document.getElementsByClassName("collapsible");
-        var i;
-
-        for (i = 0; i < coll.length; i++) {
-            coll[i].addEventListener("mouseover", function(){
-                this.classList.toggle("active");
-                this.getElementsByClassName("fa-angle-down")[0].style.display = "none";
-                this.getElementsByClassName("fa-angle-up")[0].style.display = "block";
-                var content = this.nextElementSibling;
-                content.style.maxHeight = content.scrollHeight + "px";
-            });
-            coll[i].addEventListener("mouseout", function(){
-                this.classList.toggle("active");
-                this.getElementsByClassName("fa-angle-up")[0].style.display = "none";
-                this.getElementsByClassName("fa-angle-down")[0].style.display = "block";
-                var content = this.nextElementSibling;
-                content.style.maxHeight = null;
-            });
-        }
-    </script>
   </body>
 </html>

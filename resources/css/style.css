@@ -89,7 +89,9 @@ footer {
 /* Home page stuff */
 .background-header {
     display: flex;
-    background-image: url("../icons/icon_big.png"); /*put an appropriate image here */
+    background-image: url("../images/bot.jpg");
+    background-position: center;
+    background-size: 100%;
     text-align: center;
     align-items: center;
     justify-content: center;

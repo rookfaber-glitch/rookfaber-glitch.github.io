@@ -10,3 +10,5 @@ https://developer.mozilla.org/
     Used for the blend modes for the carrots
 https://www.javascripttutorial.net/dom/css/replace-a-class-of-an-element/
     replace a class in a class list
+https://www.w3schools.com/php/php_file_create.asp
+    Used for php file handling

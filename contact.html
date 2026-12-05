@@ -27,9 +27,20 @@
         </div>
     </header>
     <hr>
-        <h1 class="content-title">Contact Me!</h1>
-        <hr>
-        <form method="post" onsubmit="formSubmission()">
+    <h1 class="content-title">Contact Me!</h1>
+    
+    <form method="get" action="contact.html">
+        <div>
+            <label for="name">Name: </label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <br>
+        <div>
+            <label for="email">Email: </label>
+            <input type="text" id="email" name="email" required>
+        </div>
+        <br>
+        <div style="border:2px solid black; padding: 30px;">
             <div>
                 <label for="subject">Subject: </label><br>
                 <input type="text" id="subject" name="subject">

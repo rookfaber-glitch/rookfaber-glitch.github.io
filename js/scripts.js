@@ -10,3 +10,4 @@ function registration() {
     event.preventDefault();
     this.rest;
 }
+

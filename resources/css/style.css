@@ -1,6 +1,10 @@
 /* color scheme should be dependent on general vibe of the images in the albums */
 /* could it change with what album is selceted? yes. Should it? idk */
 
+body {
+    background-color: paleturquoise;
+}
+
 header {
     display: flex;
     align-items: center;
@@ -23,6 +27,7 @@ header .buttons {
     /* make them button's look good */
     display: flex;
     padding-left: 10px;
+    
 }
 
 header .fa-house {
@@ -89,7 +94,9 @@ footer {
 /* Home page stuff */
 .background-header {
     display: flex;
-    background-image: url("../icons/icon_big.png"); /*put an appropriate image here */
+    background-image: url("../images/bot.jpg");
+    background-position: center;
+    background-size: 100%;
     text-align: center;
     align-items: center;
     justify-content: center;

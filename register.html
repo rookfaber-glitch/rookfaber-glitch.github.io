@@ -27,19 +27,73 @@
         </div>
     </header>
     <hr>
-    <div class="content"> <!-- probs don't need this tag, remove it once there's actually stuff in here -->
-        <p>hello</p>
-        <div height="220px" width="440px">
+        <div height="220px" width="440px" id="registration">
             <div>
+                <form method="post" onsubmit="registration()">
                 <div>
-                    
+                    <label for="name">Full Name: </label>
+                    <input type="text" id="name" name="name">
                 </div>
+
+                <div>
+                    <label for="email">Email: </label>
+                    <input type="text" id="email" name="email">
+                </div>
+                
+                <div>
+                    <label for="number">Number: </label>
+                    <input type="number" id="number" name="number">
+                </div>
+                <div>
+                    <label for="purpose">Purpose: </label>
+                    <select name="purpose" id="purpose">
+                        <option value="booking">Booking</option>
+                        <option value="contact">Contact</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="name">Budget: </label>
+                    <select name="budget" id="budget">
+                        <option value="money">$300+</option>
+                        <option value="money">$200-$299</option>
+                        <option value="money">$100-$199</option>
+                        <option value="money">$50-$100</option>
+                        <option value="money">Under $50</option>
+                    </select>
+                </div>
+                <input type="submit">
+                </form>
             </div>
         </div>
-    </div>
+        <div id="thanks" style="display: none">
+            <p>Thank You For Registering</p>
+            <img src="" alt="ADD IMAGVE">
+        </div>
     <hr>
     <footer>
         <p>Rook Faber - Ari Rahmani - <a href="https://google.com">Resume Link<!-- other words here --></a> - 2026-27</p>
+        <script>
+            var coll = document.getElementsByClassName("collapsible");
+            var i;
+
+            for (i = 0; i < coll.length; i++) {
+                coll[i].addEventListener("mouseover", function(){
+                    this.classList.toggle("active");
+                    this.getElementsByClassName("fa-angle-down")[0].style.display = "none";
+                    this.getElementsByClassName("fa-angle-up")[0].style.display = "block";
+                    var content = this.nextElementSibling;
+                    content.style.maxHeight = content.scrollHeight + "px";
+                });
+                coll[i].addEventListener("mouseout", function(){
+                    this.classList.toggle("active");
+                    this.getElementsByClassName("fa-angle-up")[0].style.display = "none";
+                    this.getElementsByClassName("fa-angle-down")[0].style.display = "block";
+                    var content = this.nextElementSibling;
+                    content.style.maxHeight = null;
+                });
+            }
+        </script>
     </footer>
   </body>
 </html>

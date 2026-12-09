@@ -43,6 +43,10 @@ footer {
     text-align: center;
 }
 
+.intro-title {
+    color: white;
+}
+
 .container {
     display: flex;
 }
